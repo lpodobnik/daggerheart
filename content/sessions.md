@@ -1,9 +1,13 @@
 ---
 title: Session Recaps
-description: 'What happened at the table, told by the fire. Latest: Session 5 — A Gift for a Gift.'
+description: 'What happened at the table, told by the fire. Latest: Session 6 — One Last Bout.'
 ---
 
 > What happened at the table, told by the fire. Newest first.
+
+## Session 6 — One Last Bout
+
+![[session-06-720p.mp4]]
 
 ## Session 5 — A Gift for a Gift
 
