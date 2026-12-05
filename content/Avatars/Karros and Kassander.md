@@ -22,7 +22,7 @@ They appeared in the centre of the continent and began to act.
 - **c. year 640** came home from the front, found the [[Dwarves]] ruling Greenhaven, and turned them to the honourable way
 
 ## Now
-Fighting in the south.
+In the [[Bazaar]]. Once, when a horde of giants twisted by the Shattering marched on the Bazaar, they broke it while the harpies of [[Divine Strike]] threw spears from above.
 
 ## Connections
 - [[Greenhaven]]: the city they purified, now contested with the [[Magisters]]
