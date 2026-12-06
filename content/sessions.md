@@ -1,9 +1,13 @@
 ---
 title: Session Recaps
-description: 'What happened at the table, told by the fire. Latest: Session 6 — One Last Bout.'
+description: 'What happened at the table, told by the fire. Latest: Session 7 — The Night of Rarities.'
 ---
 
 > What happened at the table, told by the fire. Newest first.
+
+## Session 7 — The Night of Rarities
+
+![[session-07-720p.mp4]]
 
 ## Session 6 — One Last Bout
 
