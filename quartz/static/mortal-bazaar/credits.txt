@@ -22,7 +22,8 @@ Music: original, composed and rendered in Python for this game. Instruments:
 - Versilian Studios, VSCO 2 Community Edition (CC0 1.0), https://github.com/sgossner/VSCO-2-CE
 - Choir, hurdy-gurdy, distorted strings, sub bass and reverbs: synthesised for this game.
 
-Announcer and choir source voices: Kokoro-82M v1.0 by hexgrad (Apache 2.0), https://huggingface.co/hexgrad/Kokoro-82M, run through kokoro-onnx model files (MIT), https://github.com/thewh1teagle/kokoro-onnx
+Announcer and fighter voices: made with ElevenLabs (Eleven v3 voice design, Eleven v4 speech), https://elevenlabs.io, through fal.ai. All thirteen voices are synthetic and were designed for this game.
+Choir source voices: Kokoro-82M v1.0 by hexgrad (Apache 2.0), https://huggingface.co/hexgrad/Kokoro-82M, run through kokoro-onnx model files (MIT), https://github.com/thewh1teagle/kokoro-onnx
 
 Sound effects: layered from synthesis and these packs. All CC0 1.0 (packs offered under several licences are used under CC0).
 OpenGameArt, https://opengameart.org/content/ followed by:
