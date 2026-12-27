@@ -1,0 +1,1130 @@
+{
+ "calder": {
+  "height": 1.98,
+  "top": 2.0,
+  "eyeHeight": 1.835,
+  "shoulderWidth": 0.57,
+  "hipsHeight": 1.1216,
+  "hipsScale": 1.0756,
+  "legLength": 0.928,
+  "armLength": 0.678,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2818
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.2818
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2818
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.2818
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2816
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.2816
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2816
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.2816
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00864,
+     0.08999,
+     0.03424
+    ],
+    "quaternion": [
+     -0.37705,
+     0.46278,
+     0.56744,
+     0.56717
+    ],
+    "radius": 0.024
+   },
+   "right": {
+    "position": [
+     -0.00833,
+     0.09034,
+     0.03392
+    ],
+    "quaternion": [
+     0.37111,
+     0.46033,
+     0.57112,
+     -0.56937
+    ],
+    "radius": 0.0237
+   }
+  }
+ },
+ "silk": {
+  "height": 1.86,
+  "top": 1.86,
+  "eyeHeight": 1.725,
+  "shoulderWidth": 0.316,
+  "hipsHeight": 1.0732,
+  "hipsScale": 1.0292,
+  "legLength": 0.909,
+  "armLength": 0.519,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_clothF1",
+    "parent": "mixamorig:Hips",
+    "kind": "cloth",
+    "length": 0.28
+   },
+   {
+    "name": "extra_clothF2",
+    "parent": "extra_clothF1",
+    "kind": "cloth",
+    "length": 0.3
+   },
+   {
+    "name": "extra_clothB1",
+    "parent": "mixamorig:Hips",
+    "kind": "cloth",
+    "length": 0.3406
+   },
+   {
+    "name": "extra_clothB2",
+    "parent": "extra_clothB1",
+    "kind": "cloth",
+    "length": 0.4011
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00627,
+     0.09333,
+     0.03211
+    ],
+    "quaternion": [
+     -0.27459,
+     0.54706,
+     0.63296,
+     0.47401
+    ],
+    "radius": 0.0236
+   },
+   "right": {
+    "position": [
+     -0.00601,
+     0.09271,
+     0.03202
+    ],
+    "quaternion": [
+     0.24761,
+     0.51407,
+     0.64561,
+     -0.50755
+    ],
+    "radius": 0.0234
+   }
+  }
+ },
+ "kaelen": {
+  "height": 1.86,
+  "top": 1.916,
+  "eyeHeight": 1.72,
+  "shoulderWidth": 0.412,
+  "hipsHeight": 1.0577,
+  "hipsScale": 1.0143,
+  "legLength": 0.884,
+  "armLength": 0.561,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3559
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.3559
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3559
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.3559
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3559
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.3559
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3559
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.3559
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00621,
+     0.09358,
+     0.03393
+    ],
+    "quaternion": [
+     -0.30011,
+     0.45623,
+     0.61818,
+     0.56536
+    ],
+    "radius": 0.0246
+   },
+   "right": {
+    "position": [
+     -0.00508,
+     0.09254,
+     0.03698
+    ],
+    "quaternion": [
+     0.31915,
+     0.50547,
+     0.60525,
+     -0.52566
+    ],
+    "radius": 0.024
+   }
+  }
+ },
+ "nerath": {
+  "height": 1.95,
+  "top": 1.95,
+  "eyeHeight": 1.845,
+  "shoulderWidth": 0.37,
+  "hipsHeight": 1.1058,
+  "hipsScale": 1.0605,
+  "legLength": 0.922,
+  "armLength": 0.533,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3834
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.4033
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3834
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.4033
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3836
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.4034
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3836
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.4034
+   },
+   {
+    "name": "extra_sleeveL1",
+    "parent": "mixamorig:LeftForeArm",
+    "kind": "sleeve",
+    "length": 0.282
+   },
+   {
+    "name": "extra_sleeveL2",
+    "parent": "extra_sleeveL1",
+    "kind": "sleeve",
+    "length": 0.311
+   },
+   {
+    "name": "extra_sleeveR1",
+    "parent": "mixamorig:RightForeArm",
+    "kind": "sleeve",
+    "length": 0.282
+   },
+   {
+    "name": "extra_sleeveR2",
+    "parent": "extra_sleeveR1",
+    "kind": "sleeve",
+    "length": 0.311
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00453,
+     0.09125,
+     0.03965
+    ],
+    "quaternion": [
+     -0.38935,
+     0.4685,
+     0.58059,
+     0.5402
+    ],
+    "radius": 0.0243
+   },
+   "right": {
+    "position": [
+     -0.00445,
+     0.0906,
+     0.03944
+    ],
+    "quaternion": [
+     0.39667,
+     0.48235,
+     0.5726,
+     -0.53116
+    ],
+    "radius": 0.024
+   }
+  }
+ },
+ "andvari": {
+  "height": 1.5,
+  "top": 1.5,
+  "eyeHeight": 1.385,
+  "shoulderWidth": 0.34,
+  "hipsHeight": 0.7642,
+  "hipsScale": 0.7328,
+  "legLength": 0.62,
+  "armLength": 0.469,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3046
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.3145
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3046
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.3145
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3045
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.3143
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3045
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.3143
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00205,
+     0.07123,
+     0.02686
+    ],
+    "quaternion": [
+     -0.29049,
+     0.51844,
+     0.64179,
+     0.4847
+    ],
+    "radius": 0.0158
+   },
+   "right": {
+    "position": [
+     -0.00103,
+     0.07169,
+     0.02605
+    ],
+    "quaternion": [
+     0.23745,
+     0.50662,
+     0.6496,
+     -0.51476
+    ],
+    "radius": 0.0155
+   }
+  }
+ },
+ "ferro": {
+  "height": 1.78,
+  "top": 1.78,
+  "eyeHeight": 1.645,
+  "shoulderWidth": 0.36,
+  "hipsHeight": 1.005,
+  "hipsScale": 0.9638,
+  "legLength": 0.846,
+  "armLength": 0.501,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2143
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.2241
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2143
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.2241
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2143
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.2241
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2143
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.2241
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.0044,
+     0.06531,
+     0.02452
+    ],
+    "quaternion": [
+     -0.38931,
+     0.4291,
+     0.55774,
+     0.59433
+    ],
+    "radius": 0.0181
+   },
+   "right": {
+    "position": [
+     -0.00448,
+     0.06557,
+     0.02518
+    ],
+    "quaternion": [
+     -0.39643,
+     -0.43527,
+     -0.55077,
+     0.59164
+    ],
+    "radius": 0.0184
+   }
+  }
+ },
+ "silvio": {
+  "height": 1.76,
+  "top": 1.76,
+  "eyeHeight": 1.61,
+  "shoulderWidth": 0.35,
+  "hipsHeight": 0.9735,
+  "hipsScale": 0.9336,
+  "legLength": 0.819,
+  "armLength": 0.532,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2142
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.2044
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2142
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.2044
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2142
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.2044
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2142
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.2044
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00566,
+     0.07527,
+     0.02686
+    ],
+    "quaternion": [
+     -0.3516,
+     0.53079,
+     0.58942,
+     0.49722
+    ],
+    "radius": 0.0186
+   },
+   "right": {
+    "position": [
+     -0.00555,
+     0.0749,
+     0.02553
+    ],
+    "quaternion": [
+     0.31674,
+     0.51906,
+     0.60963,
+     -0.50854
+    ],
+    "radius": 0.0189
+   }
+  }
+ },
+ "tsaka": {
+  "height": 1.84,
+  "top": 2.033,
+  "eyeHeight": 1.79,
+  "shoulderWidth": 0.343,
+  "hipsHeight": 1.0997,
+  "hipsScale": 1.0546,
+  "legLength": 0.835,
+  "armLength": 0.471,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_hair1",
+    "parent": "mixamorig:Head",
+    "kind": "hair",
+    "length": 0.2341
+   },
+   {
+    "name": "extra_hair2",
+    "parent": "extra_hair1",
+    "kind": "hair",
+    "length": 0.2344
+   },
+   {
+    "name": "extra_clothF1",
+    "parent": "mixamorig:Hips",
+    "kind": "cloth",
+    "length": 0.2654
+   },
+   {
+    "name": "extra_clothF2",
+    "parent": "extra_clothF1",
+    "kind": "cloth",
+    "length": 0.2875
+   },
+   {
+    "name": "extra_clothBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "cloth",
+    "length": 0.3145
+   },
+   {
+    "name": "extra_clothBL2",
+    "parent": "extra_clothBL1",
+    "kind": "cloth",
+    "length": 0.3543
+   },
+   {
+    "name": "extra_clothBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "cloth",
+    "length": 0.3145
+   },
+   {
+    "name": "extra_clothBR2",
+    "parent": "extra_clothBR1",
+    "kind": "cloth",
+    "length": 0.3543
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00665,
+     0.0865,
+     0.03103
+    ],
+    "quaternion": [
+     -0.38158,
+     0.55536,
+     0.56828,
+     0.47226
+    ],
+    "radius": 0.0213
+   },
+   "right": {
+    "position": [
+     -0.00585,
+     0.08519,
+     0.03171
+    ],
+    "quaternion": [
+     0.36144,
+     0.52308,
+     0.58763,
+     -0.50045
+    ],
+    "radius": 0.0213
+   }
+  }
+ },
+ "ignara": {
+  "height": 1.85,
+  "top": 1.924,
+  "eyeHeight": 1.711,
+  "shoulderWidth": 0.333,
+  "hipsHeight": 1.0981,
+  "hipsScale": 1.0531,
+  "legLength": 0.896,
+  "armLength": 0.528,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_hair1",
+    "parent": "mixamorig:Head",
+    "kind": "hair",
+    "length": 0.1884
+   },
+   {
+    "name": "extra_hair2",
+    "parent": "extra_hair1",
+    "kind": "hair",
+    "length": 0.229
+   },
+   {
+    "name": "extra_coatF1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.2914
+   },
+   {
+    "name": "extra_coatF2",
+    "parent": "extra_coatF1",
+    "kind": "coat",
+    "length": 0.3328
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3827
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.4629
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3827
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.4629
+   },
+   {
+    "name": "extra_sleeveL1",
+    "parent": "mixamorig:LeftForeArm",
+    "kind": "sleeve",
+    "length": 0.1672
+   },
+   {
+    "name": "extra_sleeveL2",
+    "parent": "extra_sleeveL1",
+    "kind": "sleeve",
+    "length": 0.1776
+   },
+   {
+    "name": "extra_sleeveR1",
+    "parent": "mixamorig:RightForeArm",
+    "kind": "sleeve",
+    "length": 0.1672
+   },
+   {
+    "name": "extra_sleeveR2",
+    "parent": "extra_sleeveR1",
+    "kind": "sleeve",
+    "length": 0.1776
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     -0.00093,
+     0.08518,
+     0.02726
+    ],
+    "quaternion": [
+     -0.24723,
+     0.55723,
+     0.64984,
+     0.45396
+    ],
+    "radius": 0.0203
+   },
+   "right": {
+    "position": [
+     0.00088,
+     0.08336,
+     0.02933
+    ],
+    "quaternion": [
+     0.21899,
+     0.49979,
+     0.67156,
+     -0.50126
+    ],
+    "radius": 0.0181
+   }
+  }
+ },
+ "kalypsa": {
+  "height": 1.86,
+  "top": 2.018,
+  "eyeHeight": 1.749,
+  "shoulderWidth": 0.347,
+  "hipsHeight": 1.1096,
+  "hipsScale": 1.0641,
+  "legLength": 0.899,
+  "armLength": 0.516,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_clothF1",
+    "parent": "mixamorig:Hips",
+    "kind": "cloth",
+    "length": 0.4123
+   },
+   {
+    "name": "extra_clothF2",
+    "parent": "extra_clothF1",
+    "kind": "cloth",
+    "length": 0.4557
+   },
+   {
+    "name": "extra_cape1",
+    "parent": "mixamorig:Hips",
+    "kind": "cape",
+    "length": 0.1412
+   },
+   {
+    "name": "extra_cape2",
+    "parent": "extra_cape1",
+    "kind": "cape",
+    "length": 0.1415
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3516
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.4136
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3516
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.4136
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00299,
+     0.0797,
+     0.03224
+    ],
+    "quaternion": [
+     -0.33756,
+     0.46531,
+     0.624,
+     0.52931
+    ],
+    "radius": 0.0198
+   },
+   "right": {
+    "position": [
+     -0.00342,
+     0.07831,
+     0.03257
+    ],
+    "quaternion": [
+     0.34327,
+     0.4855,
+     0.60887,
+     -0.5251
+    ],
+    "radius": 0.0203
+   }
+  }
+ },
+ "batiatus": {
+  "height": 1.3,
+  "top": 1.326,
+  "eyeHeight": 1.199,
+  "shoulderWidth": 0.347,
+  "hipsHeight": 0.6727,
+  "hipsScale": 0.6451,
+  "legLength": 0.541,
+  "armLength": 0.392,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.1282
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.138
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.1282
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.138
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.1281
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.1379
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.1281
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.1379
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00161,
+     0.06157,
+     0.02206
+    ],
+    "quaternion": [
+     -0.35579,
+     0.50401,
+     0.58389,
+     0.52769
+    ],
+    "radius": 0.0142
+   },
+   "right": {
+    "position": [
+     -0.00193,
+     0.05995,
+     0.02115
+    ],
+    "quaternion": [
+     0.33215,
+     0.51554,
+     0.60074,
+     -0.51285
+    ],
+    "radius": 0.0144
+   }
+  }
+ },
+ "thrym": {
+  "height": 2.7,
+  "top": 2.7,
+  "eyeHeight": 2.515,
+  "shoulderWidth": 0.66,
+  "hipsHeight": 1.4769,
+  "hipsScale": 1.4164,
+  "legLength": 1.218,
+  "armLength": 0.748,
+  "fingers": "full",
+  "extra": [
+   {
+    "name": "extra_coatFL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3445
+   },
+   {
+    "name": "extra_coatFL2",
+    "parent": "extra_coatFL1",
+    "kind": "coat",
+    "length": 0.3445
+   },
+   {
+    "name": "extra_coatFR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3445
+   },
+   {
+    "name": "extra_coatFR2",
+    "parent": "extra_coatFR1",
+    "kind": "coat",
+    "length": 0.3445
+   },
+   {
+    "name": "extra_coatBL1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3442
+   },
+   {
+    "name": "extra_coatBL2",
+    "parent": "extra_coatBL1",
+    "kind": "coat",
+    "length": 0.3442
+   },
+   {
+    "name": "extra_coatBR1",
+    "parent": "mixamorig:Hips",
+    "kind": "coat",
+    "length": 0.3442
+   },
+   {
+    "name": "extra_coatBR2",
+    "parent": "extra_coatBR1",
+    "kind": "coat",
+    "length": 0.3442
+   },
+   {
+    "name": "extra_cape1",
+    "parent": "mixamorig:Hips",
+    "kind": "cape",
+    "length": 0.19
+   },
+   {
+    "name": "extra_cape2",
+    "parent": "extra_cape1",
+    "kind": "cape",
+    "length": 0.211
+   }
+  ],
+  "grip": {
+   "left": {
+    "position": [
+     0.00976,
+     0.129,
+     0.04064
+    ],
+    "quaternion": [
+     -0.30496,
+     0.49663,
+     0.60768,
+     0.53953
+    ],
+    "radius": 0.0341
+   },
+   "right": {
+    "position": [
+     -0.0106,
+     0.12928,
+     0.04103
+    ],
+    "quaternion": [
+     0.34589,
+     0.50994,
+     0.58684,
+     -0.52529
+    ],
+    "radius": 0.0341
+   }
+  }
+ }
+}

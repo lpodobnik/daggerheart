@@ -1,0 +1,242 @@
+{
+"mixamorig:LeftHandThumb1": [
+0.30662,
+-0.2262,
+0.036,
+0.92386
+],
+"mixamorig:RightHandThumb1": [
+0.30662,
+0.2262,
+-0.036,
+0.92386
+],
+"mixamorig:LeftHandThumb2": [
+-0.08453,
+0.40015,
+-0.16053,
+0.89831
+],
+"mixamorig:RightHandThumb2": [
+-0.08453,
+-0.40015,
+0.16053,
+0.89831
+],
+"mixamorig:LeftHandThumb3": [
+0.40806,
+0.27596,
+-0.44762,
+0.74631
+],
+"mixamorig:RightHandThumb3": [
+0.40806,
+-0.27596,
+0.44762,
+0.74631
+],
+"mixamorig:LeftHandThumb4": [
+0.00515,
+0.12268,
+0.04165,
+0.99156
+],
+"mixamorig:RightHandThumb4": [
+0.00515,
+-0.12268,
+-0.04165,
+0.99156
+],
+"mixamorig:LeftHandIndex1": [
+0.74575,
+0.05641,
+-0.04419,
+0.66236
+],
+"mixamorig:RightHandIndex1": [
+0.74575,
+-0.05641,
+0.04419,
+0.66236
+],
+"mixamorig:LeftHandIndex2": [
+0.41404,
+0.01188,
+-0.01749,
+0.91001
+],
+"mixamorig:RightHandIndex2": [
+0.41404,
+-0.01188,
+0.01749,
+0.91001
+],
+"mixamorig:LeftHandIndex3": [
+0.27358,
+0.00481,
+-0.01635,
+0.9617
+],
+"mixamorig:RightHandIndex3": [
+0.27358,
+-0.00481,
+0.01635,
+0.9617
+],
+"mixamorig:LeftHandIndex4": [
+0,
+-0.00038,
+-1e-05,
+1
+],
+"mixamorig:RightHandIndex4": [
+0,
+0.00038,
+1e-05,
+1
+],
+"mixamorig:LeftHandMiddle1": [
+0.7399,
+-0.01894,
+-0.1018,
+0.6647
+],
+"mixamorig:RightHandMiddle1": [
+0.7399,
+0.01894,
+0.1018,
+0.6647
+],
+"mixamorig:LeftHandMiddle2": [
+0.58544,
+-3e-05,
+-0.00026,
+0.81072
+],
+"mixamorig:RightHandMiddle2": [
+0.58544,
+3e-05,
+0.00026,
+0.81072
+],
+"mixamorig:LeftHandMiddle3": [
+0.19385,
+1e-05,
+-8e-05,
+0.98103
+],
+"mixamorig:RightHandMiddle3": [
+0.19385,
+-1e-05,
+8e-05,
+0.98103
+],
+"mixamorig:LeftHandMiddle4": [
+0,
+-0.00102,
+3e-05,
+1
+],
+"mixamorig:RightHandMiddle4": [
+0,
+0.00102,
+-3e-05,
+1
+],
+"mixamorig:LeftHandRing1": [
+0.66717,
+-0.0715,
+0.01949,
+0.74121
+],
+"mixamorig:RightHandRing1": [
+0.66717,
+0.0715,
+-0.01949,
+0.74121
+],
+"mixamorig:LeftHandRing2": [
+0.58534,
+-0.01087,
+-0.00608,
+0.81069
+],
+"mixamorig:RightHandRing2": [
+0.58534,
+0.01087,
+0.00608,
+0.81069
+],
+"mixamorig:LeftHandRing3": [
+0.24693,
+0.00207,
+0.00799,
+0.969
+],
+"mixamorig:RightHandRing3": [
+0.24693,
+-0.00207,
+-0.00799,
+0.969
+],
+"mixamorig:LeftHandRing4": [
+0,
+0.00049,
+2e-05,
+1
+],
+"mixamorig:RightHandRing4": [
+0,
+-0.00049,
+-2e-05,
+1
+],
+"mixamorig:LeftHandPinky1": [
+0.69548,
+-0.1264,
+0.0213,
+0.70702
+],
+"mixamorig:RightHandPinky1": [
+0.69548,
+0.1264,
+-0.0213,
+0.70702
+],
+"mixamorig:LeftHandPinky2": [
+0.56746,
+-0.01863,
+-0.01464,
+0.82306
+],
+"mixamorig:RightHandPinky2": [
+0.56746,
+0.01863,
+0.01464,
+0.82306
+],
+"mixamorig:LeftHandPinky3": [
+0.27339,
+0,
+-0.00012,
+0.9619
+],
+"mixamorig:RightHandPinky3": [
+0.27339,
+0,
+0.00012,
+0.9619
+],
+"mixamorig:LeftHandPinky4": [
+0,
+-0.00078,
+-0.00029,
+1
+],
+"mixamorig:RightHandPinky4": [
+0,
+0.00078,
+0.00029,
+1
+]
+}

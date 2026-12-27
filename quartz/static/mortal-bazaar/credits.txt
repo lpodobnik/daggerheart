@@ -1,0 +1,52 @@
+# Credits
+
+A fan-made game for a home Daggerheart campaign. Not connected to any commercial fighting game.
+
+## Characters and models
+- Fighter designs: the campaign's own character art. Reference sheets and 3D meshes generated from that art (GPT Image 2 and Tripo H3.1 on fal.ai), then cleaned, rigged and weighted in Blender for this game.
+- Weapon and prop models and textures: original work for this project, made in Blender.
+- Character animations: Mixamo (Adobe), https://www.mixamo.com, used under Adobe's terms for embedding in games.
+
+## Arenas
+- 28 texture sets and 29 prop models: Poly Haven, https://polyhaven.com, CC0.
+- Backdrops: the campaign's own location art. Banners, crowd, giants: made for this project.
+
+## Effects and interface
+- Visual effects: made for this project.
+- Fonts: Cinzel (Natanael Gama) and Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1.
+- three.js, https://threejs.org, MIT licence.
+
+## Sound
+Music: original, composed and rendered in Python for this game. Instruments:
+- Versilian Studios, VCSL (CC0 1.0), https://github.com/sgossner/VCSL
+- Versilian Studios, VSCO 2 Community Edition (CC0 1.0), https://github.com/sgossner/VSCO-2-CE
+- Choir, hurdy-gurdy, distorted strings, sub bass and reverbs: synthesised for this game.
+
+Announcer and choir source voices: Kokoro-82M v1.0 by hexgrad (Apache 2.0), https://huggingface.co/hexgrad/Kokoro-82M, run through kokoro-onnx model files (MIT), https://github.com/thewh1teagle/kokoro-onnx
+
+Sound effects: layered from synthesis and these packs. All CC0 1.0 (packs offered under several licences are used under CC0).
+OpenGameArt, https://opengameart.org/content/ followed by:
+- rubberduck: 100-cc0-metal-and-wood-sfx, 100-cc0-sfx, 100-cc0-sfx-2, 25-cc0-bang-firework-sfx, 25-cc0-mud-sfx, 40-cc0-water-splash-slime-sfx, 80-cc0-creture-sfx-2, 80-cc0-rpg-sfx
+- qubodup: 37-hitspunches, 12-wet-towel-hittingfallingpunching-floor-sounds, 2-wooden-squish-splatter-sequences, 8-wet-squish-slurp-impacts, heartbeat-single-sound, swish-bamboo-stick-weapon-swhoshes
+- StarNinjas: 10-impactshield-blocks, 20-sword-sound-effects-attacks-and-clashes, crowd-shoutingspeaking-ambience
+- Nocturnal_Vanguard: cheers-0, female-hurt-grunts-groans, female-scream-1, oooooooooooooo
+- Darsycho: big-scary-troll-sounds, monster-snarls
+- AntumDeluge: gorilla-sounds
+- artisticdude: swishes-sound-pack
+- cicifyre: female-rpg-voice-starter-pack
+- CYBERDEViL: machete-vs-spatula
+- eXpl0it3r: applause-in-a-large-hall-or-church
+- EZduzziteh: squish-sounds-effects
+- HaelDB: male-gruntyelling-sounds
+- Joth: chunky-explosion
+- Ogrebane: battle-sound-effects
+- pauliuw: slimy-monster-or-murder-sounds9
+- SkyRae: female-warrior-cheer
+- thebardofblasphemy: grunts-male-death-and-pain
+- TinyWorlds: glass-break
+- trazzz123: cc0-deep-monster-roar
+- Vehicle: fantasy-weapons-and-apparel-sfx-library
+- untamedpixels: 150-combat-sound-effects, a compilation of which these sources are used:
+  Kenney, Impact Sounds, RPG Audio and Sci-fi Sounds, https://kenney.nl
+  Cosmo Myzrail Gorynych, CoMiGo's Bleeps and Bloops, https://comigo.itch.io/bleeps-n-bloops
+  lentikula, Basic Spell Impacts and Druid Spell Impacts, https://lentikula.itch.io
